@@ -403,7 +403,7 @@
     el.className = "contrast-pair";
     el.innerHTML =
       '<div class="contrast-pair__sample" style="background:' + pair.bg + ';color:' + pair.fg + '">' +
-        '<span class="contrast-pair__names">' + pair.bgName + " / " + pair.fgName + "</span>" +
+        '<span class="contrast-pair__names" style="color:' + (contrastRatio("#000000", pair.bg) >= contrastRatio("#FFFFFF", pair.bg) ? "#000000" : "#FFFFFF") + '">' + pair.bgName + " / " + pair.fgName + "</span>" +
         '<span class="contrast-pair__preview' + (outlined ? " text-outline--filled is-outlined" : "") + '">Aa · Chariff</span>' +
       "</div>" +
       '<div class="contrast-pair__meta">' +

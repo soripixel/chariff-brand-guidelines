@@ -28,13 +28,13 @@
   --ds-border: var(--ds-gray-300);
   --ds-focus-ring: var(--ds-brand);
 
-  --ds-btn-primary-bg: var(--ds-brand);
-  --ds-btn-primary-bg-hover: var(--ds-brand-hover);
-  --ds-btn-primary-bg-active: var(--ds-brand-active);
+  --ds-btn-primary-bg: #047F42;
+  --ds-btn-primary-bg-hover: #036B37;
+  --ds-btn-primary-bg-active: #024D29;
   --ds-btn-primary-fg: var(--ds-brand-on);
 
   --ds-btn-secondary-border: var(--ds-brand);
-  --ds-btn-secondary-fg: var(--ds-brand);
+  --ds-btn-secondary-fg: #047F42;
   --ds-btn-secondary-bg-hover: var(--ds-brand-muted);
   --ds-btn-secondary-bg-active: rgba(5, 155, 80, 0.16);
 
@@ -42,8 +42,8 @@
   --ds-btn-tertiary-bg-hover: var(--ds-gray-100);
   --ds-btn-tertiary-bg-active: var(--ds-gray-200);
 
-  --ds-btn-link-fg: var(--ds-brand);
-  --ds-btn-link-fg-hover: var(--ds-brand-hover);
+  --ds-btn-link-fg: #047F42;
+  --ds-btn-link-fg-hover: #036B37;
 
   --ds-control-bg: var(--ds-white);
   --ds-control-bg-active: var(--ds-brand);
@@ -54,10 +54,11 @@
 }
 
 [data-mode="dark"] .ds-ui {
+  --ds-gray-400: #A6A6A6;
   --ds-brand: #059B50;
   --ds-brand-hover: #82CDA8;
   --ds-brand-active: #059B50;
-  --ds-brand-on: #000000;
+  --ds-brand-on: #FFFFFF;
   --ds-brand-muted: rgba(5, 155, 80, 0.14);
 
   --ds-text: var(--ds-gray-100);
@@ -66,13 +67,13 @@
   --ds-border: var(--ds-gray-700);
   --ds-focus-ring: var(--ds-brand);
 
-  --ds-btn-primary-bg: var(--ds-brand);
-  --ds-btn-primary-bg-hover: var(--ds-brand-hover);
-  --ds-btn-primary-bg-active: var(--ds-brand-active);
+  --ds-btn-primary-bg: #047F42;
+  --ds-btn-primary-bg-hover: #036B37;
+  --ds-btn-primary-bg-active: #024D29;
   --ds-btn-primary-fg: var(--ds-brand-on);
 
   --ds-btn-secondary-border: var(--ds-brand);
-  --ds-btn-secondary-fg: var(--ds-brand);
+  --ds-btn-secondary-fg: #82CDA8;
   --ds-btn-secondary-bg-hover: var(--ds-brand-muted);
   --ds-btn-secondary-bg-active: rgba(5, 155, 80, 0.22);
 
@@ -254,7 +255,8 @@
 }
 
 .ds-label-rule--ideal { border-left: 3px solid var(--ds-brand); }
-.ds-label-rule--ideal .ds-label-rule__verdict { color: var(--ds-brand); }
+.ds-label-rule--ideal .ds-label-rule__verdict { color: #047F42; }
+[data-mode="dark"] .ds-label-rule--ideal .ds-label-rule__verdict { color: var(--ds-brand); }
 
 .ds-label-rule--ok { border-left: 3px solid var(--ds-gray-500); }
 .ds-label-rule--ok .ds-label-rule__verdict { color: var(--ds-gray-700); }
@@ -262,19 +264,19 @@
 
 .ds-label-rule--push { border-left: 3px solid #6E6E6E; }
 .ds-label-rule--push .ds-label-rule__verdict { color: #6E6E6E; }
-[data-mode="dark"] .ds-label-rule--push .ds-label-rule__verdict { color: #6E6E6E; }
+[data-mode="dark"] .ds-label-rule--push .ds-label-rule__verdict { color: #A6A6A6; }
 
 .ds-label-rule--no {
   border-left: 3px solid #000000;
   opacity: 0.72;
 }
 .ds-label-rule--no .ds-label-rule__verdict { color: #000000; }
-[data-mode="dark"] .ds-label-rule--no .ds-label-rule__verdict { color: #6E6E6E; }
+[data-mode="dark"] .ds-label-rule--no .ds-label-rule__verdict { color: #A6A6A6; }
 
 .ds-label-rule--no .ds-btn {
   pointer-events: none;
   text-decoration: line-through;
-  opacity: 0.55;
+  opacity: 1;
 }
 
 .ds-label-rule__note {
@@ -626,6 +628,10 @@
 }
 
 .ds-align-flow__arrow {
+  color: #036B37;
+}
+
+[data-mode="dark"] .ds-align-flow__arrow {
   color: var(--ds-brand);
 }
 
@@ -836,7 +842,7 @@
 }
 
 .ds-toggle input:disabled ~ .ds-toggle__label {
-  opacity: 0.45;
+  opacity: 0.6;
   cursor: not-allowed;
 }
 
@@ -909,7 +915,7 @@
 }
 
 .ds-checkbox input:disabled ~ .ds-checkbox__label {
-  opacity: 0.45;
+  opacity: 0.6;
 }
 
 .ds-checkbox:has(input:disabled) {
@@ -979,7 +985,7 @@
 
 .ds-radio input:disabled + .ds-radio__mark,
 .ds-radio input:disabled ~ .ds-radio__label {
-  opacity: 0.45;
+  opacity: 0.6;
 }
 
 .ds-radio:has(input:disabled) {
